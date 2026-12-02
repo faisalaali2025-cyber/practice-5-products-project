@@ -63,6 +63,10 @@ public class StockManager
      */
     public int numberInStock(int id)
     {
+        Product product = findProduct(id);
+        if (product != null) {
+            return product
+        }
         return 0;
     }
 
