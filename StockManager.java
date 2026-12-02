@@ -38,7 +38,9 @@ public class StockManager
     public void delivery(int id, int amount)
     {
         Product product = findProduct(id);
-        if(
+        if(product !=null) {
+            product.increaseQuantity(amount);
+        }
     }
     
     /**
